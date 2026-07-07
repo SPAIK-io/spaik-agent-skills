@@ -12,6 +12,7 @@ A *skill* is nothing magical: a `SKILL.md` file that tells your agent how to do 
 | [`folder-cleanup`](./folder-cleanup) | Systematically cleans up any folder: inventory, dedupe, categorize, restructure — never deletes without your confirmation. |
 | [`session-retro`](./session-retro) | A hard, honest retrospective on a presentation or workshop you gave, based on the transcript. Writes the lessons back into your materials. |
 | [`meeting-debrief`](./meeting-debrief) | Turns a meeting transcript plus three questions to you into an updated page in a markdown knowledge base your agent maintains. |
+| [`advisor-board`](./advisor-board) | Convenes a board of 16 well-known business thinkers (synthesized from their public work) to challenge a strategic decision from every angle. |
 
 Together they cover one loop: **challenge the plan → do the work → learn from how it went.**
 
