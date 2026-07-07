@@ -46,6 +46,14 @@ Same pattern via `GEMINI.md`: paste or reference the `SKILL.md` content.
 
 `SKILL.md` is plain markdown. Paste it into the context and say "follow this".
 
+## Also from our kitchen
+
+| Skill | What it does |
+|---|---|
+| [`lenny-coach`](https://github.com/jochemspaik/lenny-coach) | A startup coach built on all 305 episodes of Lenny's Podcast — full transcripts included, so advice comes with exact quotes. Lives in its own repo (26 MB of transcripts). |
+
+Install it the same way: clone that repo and copy the folder into your skills directory.
+
 ## Build your own
 
 The fastest way to learn what makes a skill good: open one of these files and notice that it's just clear instructions — when to activate, the workflow step by step, and the rules that keep quality up. Start from a task you do more than once a week, write down how you'd brief a sharp colleague on it, and save that as `SKILL.md`.
